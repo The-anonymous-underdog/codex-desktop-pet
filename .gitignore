@@ -1,0 +1,10 @@
+.env
+.env.*
+__pycache__/
+node_modules/
+.venv/
+bin/
+*.exe
+*.pdb
+*.pem
+*.key
